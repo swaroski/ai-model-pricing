@@ -1,0 +1,96 @@
+name,provider,category,openWeights,contextWindow,input,output,cachedInput,blended,from,checked
+GLM-OCR,Z.ai (Zhipu AI),ocr,true,131K tokens (config),0.03,0.03,,0.03,Z.ai API,2026-11-02
+Ling-3.0-flash-Sante,Ant Group (inclusionAI),language,true,256K tokens,0.07,0.22,,0.108,Vercel AI Gateway,2026-10-31
+LFM3,Liquid AI,small,true,"256K tokens (text model; 128K for vision and decision, 32K for audio and omni)",0.08,0.2,,0.11,Liquid API,2026-10-28
+Hy4 flash,"Tencent (Hy, formerly Hunyuan)",language,true,1M tokens,0.07,0.281,0.003,0.123,Tencent,2026-12-01
+Laguna S 2.1,Poolside,coding,true,1M tokens,0.1,0.2,0.01,0.125,API gateway listing,2026-11-07
+Phi-4-multimodal,Microsoft,multimodal,true,128K tokens,0.08,0.32,,0.14,Azure AI Foundry,2026-10-26
+Llama 4 Scout,Meta,language,true,10M tokens,0.1,0.3,,0.15,DeepInfra,2026-11-09
+Llama Guard 4,Meta,decision,true,,0.18,0.18,,0.18,DeepInfra,2026-11-09
+Claude Haiku 5.5,Anthropic,language,false,1M tokens,0.1,0.5,0.01,0.2,Anthropic API,2026-11-26
+GPT-6 Luna,OpenAI,language,false,1.05M tokens,0.1,0.5,0.01,0.2,OpenAI API,2026-11-26
+Muse Ember,Meta,language,false,1M tokens,0.1,0.5,,0.2,Meta Model API,2026-11-11
+Qwen3.8-Flash-Next,Alibaba (Qwen),language,true,262K tokens (1M extended and hosted),0.15,0.47,0.016,0.23,Qwen Cloud (Qwen3.8-Flash),2026-10-26
+GLM-5.3-Flash,Z.ai (Zhipu AI),language,true,1M tokens,0.15,0.5,0.03,0.237,Z.ai API,2026-10-26
+Inkling 2 Mini,Thinking Machines Lab,small,true,1M tokens,0.15,0.5,,0.237,Tinker,2026-11-21
+Nemotron 3.5 Super VL,NVIDIA,multimodal,true,1M tokens,0.15,0.5,,0.237,API gateway listing,2026-10-23
+MiniMax-M3.1-Flash,MiniMax,language,true,1M tokens,0.15,0.6,0.015,0.262,MiniMax API,2026-10-26
+Mistral Small 4,Mistral AI,language,true,256K tokens,0.15,0.6,,0.262,Mistral API,2026-10-26
+Ripple-65B Preview,Ricursive Intelligence,coding,true,1M tokens,0.2,0.6,,0.3,GMICloud,2026-11-05
+LFM2.5-24B-A2B,Liquid AI,small,true,131K tokens,0.1,1,,0.325,Liquid Console,2026-10-28
+MAI-Code-1.1-Flash,Microsoft AI,coding,false,256K tokens,0.2,1.2,0.02,0.45,GitHub Copilot,2026-11-06
+Codestral 25.08,Mistral AI,coding,false,128K tokens,0.3,0.9,,0.45,Mistral API,2026-10-25
+Ling-3.1-flash,Ant Group (inclusionAI),reasoning,true,1M tokens,0.3,0.9,0.06,0.45,inclusionAI API,2026-10-25
+Ling-3.2-flash,Ant Group (inclusionAI),multimodal,false,1M tokens,0.3,0.9,0.06,0.45,API gateway listing,2026-11-26
+Inkling 2 Small,Thinking Machines Lab,multimodal,false,1M tokens,0.3,1,,0.475,Tinker,2026-11-11
+Moondream 3.1 (9B-A2B),Moondream (M87 Labs),multimodal,true,,0.3,1,,0.475,Moondream Cloud,2026-11-07
+Llama 4 Maverick,Meta,language,true,1M tokens,0.35,1,,0.512,Parasail,2026-11-09
+DeepSeek-V4.1-Flash,DeepSeek,language,true,1M tokens,0.3,1.2,,0.525,DeepSeek API,2026-10-26
+LongCat-2.0,Meituan,language,true,1M tokens,0.3,1.2,0.006,0.525,AtlasCloud,2026-11-07
+MiniMax-M3,MiniMax,language,true,1M tokens,0.3,1.2,0.06,0.525,MiniMax API,2026-10-26
+Muse Glimmer,Meta,language,true,131K tokens,0.3,1.2,,0.525,DeepInfra,2026-10-22
+MiMo-V2.6-Pro,Xiaomi,reasoning,true,1M tokens,0.435,0.87,0.004,0.544,Xiaomi API,2026-10-25
+DaisyRose-27B,RadixArk,coding,true,256K tokens,0.15,1.875,0.0375,0.581,DeepInfra via OpenRouter,2026-11-26
+Command A+,Cohere,language,true,128K tokens,0.3,1.5,,0.6,API gateway listing,2026-10-26
+Beam,Reflection,reasoning,true,1M tokens,0.4,1.2,0.04,0.6,Together AI / Baseten,2026-10-26
+Gemini 3.5 Flash-Lite,Google,language,false,1M tokens,0.3,2.5,0.03,0.85,Gemini API,2026-11-26
+Jina OCR v1,Jina AI (Elastic),ocr,true,32K tokens,0.5,2,,0.875,Jina API,2026-11-02
+Mistral Large 4,Mistral AI,language,true,1M tokens,0.7,2.1,0.07,1.05,Mistral API,2026-11-07
+Qwen3.8-27B,Alibaba (Qwen),language,true,262K tokens (1M extended),0.5,3,0.1,1.125,Qwen Cloud,2026-10-22
+Hy4 preview,"Tencent (Hy, formerly Hunyuan)",coding,true,1M tokens,0.834,2.501,0.042,1.251,Tencent Cloud TokenHub,2026-10-25
+Hy4,"Tencent (Hy, formerly Hunyuan)",language,false,1M tokens,0.834,2.501,0.042,1.251,Tencent,2026-11-11
+Step 5 Preview,StepFun,reasoning,true,1M tokens,1,2.7,,1.425,StepFun API,2026-10-25
+Gemini 3.6 Flash,Google,language,false,1M tokens,0.75,3.75,0.075,1.5,Gemini API,2026-11-26
+Gemini 3.8 Flash,Google,language,false,1M tokens,0.75,3.75,,1.5,Gemini API,2026-11-26
+Sakana Namazu,Sakana AI,language,false,256K tokens (per trackers),0.95,4,0.15,1.712,Sakana AI API,2026-10-25
+Inkling,Thinking Machines Lab,multimodal,true,1M tokens,1,4.05,,1.762,Together,2026-11-07
+DeepSeek-V4-Pro,DeepSeek,reasoning,true,1M tokens,1.32,3.96,,1.98,DeepSeek API,2026-10-26
+Gemini Robotics ER 2,Google,multimodal,false,128K tokens,1,5,0.1,2,Gemini API,2026-11-26
+GPT-6.1 Terra,OpenAI,language,false,1.05M tokens,1,5,0.05,2,OpenAI API,2026-11-06
+Muse Spark 1.3,Meta,language,false,1M tokens,1.25,4.25,0.15,2,Meta API,2026-10-23
+Muse Spark Open,Meta,language,true,1M tokens,1.25,4.25,0.15,2,API gateway listing,2026-10-23
+GLM-5.3,Z.ai (Zhipu AI),coding,true,1M tokens,1.4,4.4,0.26,2.15,Z.ai API,2026-10-26
+Qwen4-Max,Alibaba (Qwen),reasoning,false,1M tokens,1.5,4.5,0.075,2.25,"QwenCloud (Singapore region), list price",2026-11-23
+Gemini 4 Hydrogen,Google,language,false,1M tokens,1.5,7.5,0.075,3,Gemini API,2026-11-26
+Mistral Medium 3.5,Mistral AI,language,true,256K tokens,1.5,7.5,,3,Mistral API,2026-10-22
+Grok 4.7,SpaceXSI (formerly xAI),language,false,500K tokens,2,6,0.5,3,xAI API,2026-10-26
+Qwen3.8-Max,Alibaba (Qwen),reasoning,true,1M tokens,2,6,,3,Qwen Cloud,2026-10-26
+MAI-Thinking-1,Microsoft AI,reasoning,false,256K tokens,2,8,,3.5,Microsoft Foundry,2026-11-06
+Aion 3.5,Aion Labs (Deep Forge),roleplay,false,262K tokens,3,6,0.75,3.75,Aion Labs,2026-11-05
+Claude Sonnet 5.5,Anthropic,language,false,1M tokens,2,10,0.1,4,Anthropic API,2026-11-26
+GPT-6.1 Sol,OpenAI,language,false,1.05M tokens,2,10,0.1,4,OpenAI API,2026-11-26
+GPT-6.2 Sol,OpenAI,language,false,1.05M tokens,2,10,0.1,4,OpenAI API,2026-11-26
+Kimi K3.1 Pro,Moonshot AI,reasoning,false,1M tokens,2,10,0.2,4,Kimi API,2026-11-01
+Gemini 3.5 Transcribe,Google,stt,false,,2,12,,4.5,Gemini API,2026-11-26
+Gemini 3.8 Live,Google,audio,false,128K tokens,3,12,,5.25,Gemini API (audio),2026-11-26
+Gemini 4 Neon,Google,reasoning,false,1M tokens,3,15,0.15,6,Gemini API,2026-11-25
+Kimi K3,Moonshot AI,reasoning,true,1M tokens,3,15,0.3,6,Kimi API,2026-10-26
+Nano Banana 2 Lite,Google,image,false,"65,536 input tokens",0.25,30,,7.688,Gemini API (image output),2026-11-26
+Gemini 3.5 Live Translate,Google,audio,false,128K tokens,3.5,21,,7.875,Gemini API (audio),2026-11-26
+Claude Opus 5.5,Anthropic,language,false,1M tokens,4,20,0.2,8,Anthropic API,2026-11-26
+Gemini 4 Argon,Google,reasoning,false,1M tokens,4,20,0.2,8,Gemini API,2026-11-26
+Gemini 4 Carbon,Google,reasoning,false,1M tokens,4,20,0.2,8,Gemini API,2026-11-26
+Muse Wonder,Meta,language,false,1M tokens,4,20,0.2,8,Meta API,2026-10-23
+GPT-Rosalind,OpenAI,reasoning,false,Not stated,5,25,0.5,10,OpenAI API,2026-11-26
+Claude Fable 5.2,Anthropic,reasoning,false,1M tokens,8,40,0.2,16,Anthropic API,2026-11-26
+Claude Mythos 5.2,Anthropic,reasoning,false,1M tokens,8,40,0.2,16,Anthropic API,2026-11-26
+GPT-6.2 Astra,OpenAI,reasoning,false,1.05M tokens,8,40,0.4,16,OpenAI API,2026-11-26
+Claude Fable 5.1,Anthropic,reasoning,false,1M tokens,10,50,0.25,20,Anthropic API,2026-11-09
+GPT-6 Astra,OpenAI,reasoning,false,1.05M tokens,10,50,1,20,OpenAI API,2026-11-26
+GPT-5.6-Cyber,OpenAI,reasoning,false,400K tokens,12.5,75,1.25,28.125,OpenAI API,2026-11-07
+GPT-6 Cyber,OpenAI,reasoning,false,"1,050,000 tokens",20,100,2,40,OpenAI API,2026-11-06
+Perplexity Decider (pplx-decider),Perplexity,decision,true,262K tokens (trained to about 32K),0.02,0,,,Perplexity API,2026-10-22
+DecisionNode,Bynn Intelligence,decision,false,64K tokens,0.042,0,,,Bynn API,2026-10-28
+Jev,TypeSafe AI,decision,false,64K tokens (262K with long-context header),0.042,0,,,TypeSafe AI API,2026-10-26
+Microsoft-Decision-1,Microsoft AI,decision,false,32K tokens,0.042,0,,,Microsoft Foundry,2026-11-06
+Jina Reranker v3.5,Jina AI (Elastic),embedding,true,131K tokens,0.05,,,,Jina API,2026-10-22
+"ScaleDown Constrained Decoding Models (Classify, Extract, Summarize)",ScaleDown,decision,false,1M tokens,0.05,0,,,ScaleDown API,2026-10-26
+Voyage rerank-3,Voyage AI (MongoDB),embedding,false,32K tokens,0.05,,,,Voyage AI API,2026-10-26
+Gemini Decision 1,Google,decision,false,262K tokens,0.1,0,,,Gemini API,2026-11-26
+voyage-4-large,Voyage AI (MongoDB),embedding,false,32K tokens,0.12,,,,Voyage AI API,2026-10-26
+text-embedding-3-large,OpenAI,embedding,false,8K tokens,0.13,,,,OpenAI API,2026-10-26
+Gemini Embedding 2,Google,embedding,false,8K tokens,0.2,,,,Gemini API,2026-10-22
+Marengo 3.5,TwelveLabs,embedding,false,,0.2,,,,TwelveLabs Embed API,2026-10-26
+Clef,Cloudflare,decision,true,64K tokens,0.24,0,,,Cloudflare Workers AI,2026-10-26
+Gemini 3.8 Flash TTS,Google,tts,false,,0.5,,,,Gemini API,2026-11-26
+Gemini Omni 1.2 Flash,Google,video,false,"131,072 tokens",1.5,,,,Gemini API,2026-11-09
